@@ -1,0 +1,1 @@
+-record(assign, {start :: integer(), stop :: integer()}).

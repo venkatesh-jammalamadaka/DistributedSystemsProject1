@@ -1,0 +1,1 @@
+-record(run, {boss :: gleam@erlang@process:subject(lukas:boss_msg())}).

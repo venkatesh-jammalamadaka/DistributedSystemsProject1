@@ -1,0 +1,1 @@
+-record(report, {found :: list(integer())}).

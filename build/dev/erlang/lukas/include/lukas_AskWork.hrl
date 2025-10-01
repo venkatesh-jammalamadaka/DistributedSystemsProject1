@@ -1,0 +1,1 @@
+-record(ask_work, {reply :: gleam@erlang@process:subject(lukas:task())}).

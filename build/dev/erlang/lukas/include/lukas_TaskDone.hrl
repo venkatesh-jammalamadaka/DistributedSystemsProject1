@@ -1,0 +1,1 @@
+-record(task_done, {found :: list(integer()), work_ms :: integer()}).

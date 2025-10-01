@@ -1,0 +1,1 @@
+-record(wait, {reply :: gleam@erlang@process:subject(nil)}).
